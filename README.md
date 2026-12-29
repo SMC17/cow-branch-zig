@@ -54,7 +54,7 @@ zig build test                  # 11 unit tests
 
 ## Credit
 
-Concepts adapted from Neon Pageserver (castle L324) + Iceberg via tableformat-zig (castle L6 / Airbnb origin) + PlanetScale branching workflow (castle L165). Frontier port by Sean Collins (`sean@sunlitmoon.online`).
+Concepts adapted from Neon Pageserver (castle L324) + Iceberg via tableformat-zig (castle L6 / Airbnb origin) + PlanetScale branching workflow (castle L165). Frontier port by SMC17.
 
 ## License
 
