@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "cow-branch-zig",
-  "visibility": "private",
+  "visibility": "public",
   "systems": [
     "Darwin",
     "Linux"
@@ -48,7 +48,7 @@
   ],
   "limitations": [
     "Synthetic fixtures and finite tests; no production or performance claim.",
-    "Package and repository remain private until an explicit public-release decision.",
+    "Package and repository are public.",
     "Hosted automation is configured, not proven while the account billing restriction prevents Actions from starting."
   ]
 }
